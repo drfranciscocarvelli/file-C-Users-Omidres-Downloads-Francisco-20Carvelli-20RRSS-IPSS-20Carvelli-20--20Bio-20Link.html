@@ -1,2 +1,2 @@
-# file-C-Users-Omidres-Downloads-Francisco-20Carvelli-20RRSS-IPSS-20Carvelli-20--20Bio-20Link.html
+https://drive.google.com/file/d/1szA4lxBPDAo-CH4jxA_PMNl3TGekGStN/view?usp=sharing
 Puntuación Internacional de Síntomas Prostáticos (IPSS)
